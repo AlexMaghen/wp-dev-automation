@@ -1,5 +1,16 @@
 # wp-dev cheat sheet
 
+## Installing wp-dev
+
+In the Claude desktop app on your Mac, open the **Code** tab, start a session in any folder, and
+paste this:
+
+> Install the wp-dev Claude plugin from https://github.com/AlexMaghen/wp-dev-automation by following its README, then tell me how to start my first site. Run every step yourself. The repo is public, so skip any GitHub sign-in.
+
+When Claude says it's installed, start a **new** session.
+
+## Using wp-dev
+
 Type **`/wp-dev`** in any session to start, or to open a site you already have. After that, just
 say what you want in that site's session. These words work, and so does your own phrasing.
 
@@ -19,7 +30,7 @@ say what you want in that site's session. These words work, and so does your own
 | Bring it back | "unarchive my wp-dev project" |
 | Delete the local copy | "delete the local copy" (also removes wpsync from the live site) |
 
-**Good to know**
+## Good to know
 
 - Nothing on the live site's pages or content changes until you publish.
 - Publishing replaces the **whole** live site, including anything added there since your last pull.

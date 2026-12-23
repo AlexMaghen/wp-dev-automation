@@ -13,7 +13,7 @@ Once it's installed, start a new session in the Claude app's **Code** tab, in an
 **`/wp-dev`**. That's the one command for everything: it checks this Mac has what it needs,
 opens the wp-dev panel beside the chat, and offers to set up a new site or open one you have.
 
-What you can ask for after that: the [cheat sheet](docs/cheat-sheet.md).
+What you can ask for after that: the [cheat sheet](docs/cheat-sheet.md) ([PDF](docs/cheat-sheet.pdf)).
 
 ## Initial setup
 
